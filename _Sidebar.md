@@ -1,6 +1,5 @@
-#### Proyectos JDBC - Java
-* [Proyecto Swing Jdbc - Sqlite](Swing---Jdbc---SQlite)
-* [Proyecto Swing Jdbc - Maven Sqlite](Maven-Spring-Swing)
+#### Proyecto Los médicos - Java
 * [Requerimientos](Requerimientos)
 * [Listado de Casos de Uso](Casos-de-Uso)
+* [Diseño - Diagrama de clases](Swing---Jdbc---SQlite)
 ---------
